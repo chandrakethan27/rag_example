@@ -1,0 +1,19 @@
+# Core RAG dependencies
+langchain>=0.3.14
+langchain-openai>=0.2.14
+langchain-community>=0.3.14
+openai>=1.59.9
+faiss-cpu>=1.13.0
+
+# Document processing
+pypdf>=5.1.0
+
+# MCP Server
+mcp[cli]>=1.2.0
+
+# Web server
+fastapi>=0.115.6
+uvicorn>=0.34.0
+
+# Environment
+python-dotenv>=1.0.1

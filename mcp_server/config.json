@@ -1,0 +1,14 @@
+{
+    "mcpServers": {
+        "rag-knowledge-base": {
+            "command": "python",
+            "args": [
+                "mcp_server/server.py"
+            ],
+            "cwd": "/Users/chandrakethan/Desktop/rag_example",
+            "env": {
+                "OPENAI_API_KEY": "your-key-here"
+            }
+        }
+    }
+}
